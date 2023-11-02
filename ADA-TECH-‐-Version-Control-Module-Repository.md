@@ -1,8 +1,8 @@
-#Title 1
+# Title 1
 
-##Title 2
+## Title 2
 
-###Title 3
+### Title 3
 
 **This is a bold text**
 *This is a italic text*
